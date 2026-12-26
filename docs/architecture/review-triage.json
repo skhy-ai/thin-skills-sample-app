@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-26T10:16:46+00:00",
+  "repo": "C:\\Projects\\ai-middleware-workspace\\thin-skills-sample-app",
+  "summary": {
+    "fix_total": 6,
+    "do_not_fix_total": 8,
+    "by_fix_bucket": {
+      "parse_errors": 0,
+      "import_cycles": 0,
+      "oversized_modules": 0,
+      "untested_hotspots": 0,
+      "missing_docstrings": 6,
+      "orphan_candidates": 0
+    },
+    "by_do_not_fix_bucket": {
+      "declared_roots": 7,
+      "ignored_directories": 0,
+      "dynamic_hooks": 1,
+      "healthy_unchanged": 0
+    }
+  },
+  "what_to_fix": {
+    "parse_errors": [],
+    "import_cycles": [],
+    "oversized_modules": [],
+    "untested_hotspots": [],
+    "missing_docstrings": [
+      {
+        "module": ".opencode/skills/_shared/vidur_client.py",
+        "line_range": "L97-L107",
+        "severity": "Docs",
+        "missing_module_doc": false,
+        "missing_symbols": [
+          "main"
+        ],
+        "tier1_symbols": [
+          "main"
+        ],
+        "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+        "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)"
+      },
+      {
+        "module": ".opencode/skills/ai-search-seo-geo/scripts/seo_geo_client.py",
+        "line_range": "L61-L84",
+        "severity": "Docs",
+        "missing_module_doc": false,
+        "missing_symbols": [
+          "main"
+        ],
+        "tier1_symbols": [
+          "main"
+        ],
+        "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+        "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)"
+      },
+      {
+        "module": ".opencode/skills/arch-graph-planner/scripts/arch_graph_client.py",
+        "line_range": "L61-L84",
+        "severity": "Docs",
+        "missing_module_doc": false,
+        "missing_symbols": [
+          "main"
+        ],
+        "tier1_symbols": [
+          "main"
+        ],
+        "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+        "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)"
+      },
+      {
+        "module": ".opencode/skills/llm-eval-probe-architect/scripts/eval_probe_client.py",
+        "line_range": "L61-L84",
+        "severity": "Docs",
+        "missing_module_doc": false,
+        "missing_symbols": [
+          "main"
+        ],
+        "tier1_symbols": [
+          "main"
+        ],
+        "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+        "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)"
+      },
+      {
+        "module": ".opencode/skills/repo-history-sanitizer/scripts/repo_sanitize.py",
+        "line_range": "L323-L371",
+        "severity": "Docs",
+        "missing_module_doc": false,
+        "missing_symbols": [
+          "main"
+        ],
+        "tier1_symbols": [
+          "main"
+        ],
+        "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+        "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)"
+      },
+      {
+        "module": ".opencode/skills/scientific-orbital-mechanics/scripts/orbit_client.py",
+        "line_range": "L61-L84",
+        "severity": "Docs",
+        "missing_module_doc": false,
+        "missing_symbols": [
+          "main"
+        ],
+        "tier1_symbols": [
+          "main"
+        ],
+        "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+        "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)"
+      }
+    ],
+    "orphan_candidates": []
+  },
+  "what_not_to_fix": {
+    "declared_roots": [
+      {
+        "module": ".opencode/skills/_shared/vidur_client.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      },
+      {
+        "module": ".opencode/skills/ai-search-seo-geo/scripts/seo_geo_client.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      },
+      {
+        "module": ".opencode/skills/arch-graph-planner/scripts/arch_graph_client.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      },
+      {
+        "module": ".opencode/skills/llm-eval-probe-architect/scripts/eval_probe_client.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      },
+      {
+        "module": ".opencode/skills/repo-history-sanitizer/scripts/repo_sanitize.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      },
+      {
+        "module": ".opencode/skills/scientific-orbital-mechanics/scripts/orbit_client.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      },
+      {
+        "module": "src/app.py",
+        "reason": "Declared root, test, entrypoint, or route handler"
+      }
+    ],
+    "ignored_directories": [],
+    "dynamic_hooks": [
+      {
+        "module": "src/mission.py",
+        "symbol": "MissionTarget",
+        "line_range": "L9-L14",
+        "reason": "Framework/route/CLI hook (dataclass)"
+      }
+    ],
+    "healthy_unchanged": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-26T10:16:46+00:00",
+  "summary": {
+    "fix_total": 6,
+    "do_not_fix_total": 8,
+    "by_fix_bucket": {
+      "parse_errors": 0,
+      "import_cycles": 0,
+      "oversized_modules": 0,
+      "untested_hotspots": 0,
+      "missing_docstrings": 6,
+      "orphan_candidates": 0
+    },
+    "by_do_not_fix_bucket": {
+      "declared_roots": 7,
+      "ignored_directories": 0,
+      "dynamic_hooks": 1,
+      "healthy_unchanged": 0
+    }
+  },
+  "do_not_fix_counts": {
+    "declared_roots": 7,
+    "ignored_directories": 0,
+    "dynamic_hooks": 1,
+    "healthy_unchanged": 0
+  },
+  "packaged_items": 6,
+  "slices": [
+    {
+      "bucket": "missing_docstrings",
+      "severity": "Docs",
+      "module": ".opencode/skills/_shared/vidur_client.py",
+      "line_range": "L97-L107",
+      "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+      "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)",
+      "excerpt": "97: def main(argv: list[str] | None = None) -> int:\n98:     parser = argparse.ArgumentParser(description=\"Thin client for local Vidur compiled skill engines.\")\n99:     parser.add_argument(\"slug\", help=\"Skill slug (e.g. repo-history-sanitizer, llm-eval-probe-architect)\")\n100:     parser.add_argument(\"--action\", required=True, help=\"Engine action name\")\n101:     parser.add_argument(\"--args-json\", default=\"{}\", help=\"JSON object of action arguments\")\n102:     parser.add_argument(\"--repo\", default=None, help=\"Target repository path\")\n103:     args = parser.parse_args(argv)\n104: \n105:     res = run_via_vidur(args.slug, args.action, json.loads(args.args_json), repo=args.repo)\n106:     print(json.dumps(res, indent=2))\n107:     return 0\n108: \n109: \n110: if __name__ == \"__main__\":\n111:     raise SystemExit(main())"
+    },
+    {
+      "bucket": "missing_docstrings",
+      "severity": "Docs",
+      "module": ".opencode/skills/ai-search-seo-geo/scripts/seo_geo_client.py",
+      "line_range": "L61-L84",
+      "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+      "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)",
+      "excerpt": "61: def main(argv: Optional[List[str]] = None) -> int:\n62:     tokens = list(sys.argv[1:] if argv is None else argv)\n63:     if \"--help\" in tokens or \"-h\" in tokens:\n64:         print(\"Thin client for compiled Vidur engine: \" + SLUG)\n65:         print(\"Actions: \" + \", \".join(KNOWN_ACTIONS))\n66:         return 0\n67: \n68:     action, args, repo = _parse_kv_args(tokens)\n69:     res = run_via_vidur(SLUG, action, args=args, repo=repo)\n70:     report = res.get(\"result\", res)\n71:     out_text = json.dumps(report, indent=2)\n72: \n73:     out_path = args.get(\"output\") if False else None\n74:     if out_path:\n75:         p = Path(str(out_path))\n76:         p.parent.mkdir(parents=True, exist_ok=True)\n77:         payload = report.get(\"report\", report) if isinstance(report, dict) else report\n78:         p.write_text(json.dumps(payload, indent=2) + \"\\n\", encoding=\"utf-8\")\n79:     else:\n80:         print(out_text)\n81: \n82:     if isinstance(report, dict) and \"exit_code\" in report:\n83:         return int(report[\"exit_code\"])\n84:     return 0\n85: \n86: \n87: if __name__ == \"__main__\":\n88:     raise SystemExit(main())"
+    },
+    {
+      "bucket": "missing_docstrings",
+      "severity": "Docs",
+      "module": ".opencode/skills/arch-graph-planner/scripts/arch_graph_client.py",
+      "line_range": "L61-L84",
+      "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+      "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)",
+      "excerpt": "61: def main(argv: Optional[List[str]] = None) -> int:\n62:     tokens = list(sys.argv[1:] if argv is None else argv)\n63:     if \"--help\" in tokens or \"-h\" in tokens:\n64:         print(\"Thin client for compiled Vidur engine: \" + SLUG)\n65:         print(\"Actions: \" + \", \".join(KNOWN_ACTIONS))\n66:         return 0\n67: \n68:     action, args, repo = _parse_kv_args(tokens)\n69:     res = run_via_vidur(SLUG, action, args=args, repo=repo)\n70:     report = res.get(\"result\", res)\n71:     out_text = json.dumps(report, indent=2)\n72: \n73:     out_path = args.get(\"output\") if False else None\n74:     if out_path:\n75:         p = Path(str(out_path))\n76:         p.parent.mkdir(parents=True, exist_ok=True)\n77:         payload = report.get(\"report\", report) if isinstance(report, dict) else report\n78:         p.write_text(json.dumps(payload, indent=2) + \"\\n\", encoding=\"utf-8\")\n79:     else:\n80:         print(out_text)\n81: \n82:     if isinstance(report, dict) and \"exit_code\" in report:\n83:         return int(report[\"exit_code\"])\n84:     return 0\n85: \n86: \n87: if __name__ == \"__main__\":\n88:     raise SystemExit(main())"
+    },
+    {
+      "bucket": "missing_docstrings",
+      "severity": "Docs",
+      "module": ".opencode/skills/llm-eval-probe-architect/scripts/eval_probe_client.py",
+      "line_range": "L61-L84",
+      "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+      "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)",
+      "excerpt": "61: def main(argv: Optional[List[str]] = None) -> int:\n62:     tokens = list(sys.argv[1:] if argv is None else argv)\n63:     if \"--help\" in tokens or \"-h\" in tokens:\n64:         print(\"Thin client for compiled Vidur engine: \" + SLUG)\n65:         print(\"Actions: \" + \", \".join(KNOWN_ACTIONS))\n66:         return 0\n67: \n68:     action, args, repo = _parse_kv_args(tokens)\n69:     res = run_via_vidur(SLUG, action, args=args, repo=repo)\n70:     report = res.get(\"result\", res)\n71:     out_text = json.dumps(report, indent=2)\n72: \n73:     out_path = args.get(\"output\") if False else None\n74:     if out_path:\n75:         p = Path(str(out_path))\n76:         p.parent.mkdir(parents=True, exist_ok=True)\n77:         payload = report.get(\"report\", report) if isinstance(report, dict) else report\n78:         p.write_text(json.dumps(payload, indent=2) + \"\\n\", encoding=\"utf-8\")\n79:     else:\n80:         print(out_text)\n81: \n82:     if isinstance(report, dict) and \"exit_code\" in report:\n83:         return int(report[\"exit_code\"])\n84:     return 0\n85: \n86: \n87: if __name__ == \"__main__\":\n88:     raise SystemExit(main())"
+    },
+    {
+      "bucket": "missing_docstrings",
+      "severity": "Docs",
+      "module": ".opencode/skills/repo-history-sanitizer/scripts/repo_sanitize.py",
+      "line_range": "L323-L371",
+      "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+      "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)",
+      "excerpt": "323: def main(argv: list[str] | None = None) -> int:\n324:     parser = argparse.ArgumentParser(description=\"Scan git repo for oversized blobs, secret leaks, and .git/LFS bloat.\")\n325:     sub = parser.add_subparsers(dest=\"cmd\", required=True)\n326: \n327:     p_scan = sub.add_parser(\"scan\", help=\"Scan staged files and unpushed commits\")\n328:     p_scan.add_argument(\"--repo\", default=\".\")\n329:     p_scan.add_argument(\"--base\", default=\"main\")\n330:     p_scan.add_argument(\"--max-mb\", type=int, default=50)\n331:     p_scan.add_argument(\"--output\", default=\"\")\n332: \n333:     p_audit = sub.add_parser(\"audit\", help=\"Audit .git/objects and .git/lfs/objects bloat\")\n334:     p_audit.add_argument(\"--repo\", action=\"append\", default=[])\n335:     p_audit.add_argument(\"--workspace\", default=\"\")\n336:     p_audit.add_argument(\"--output\", default=\"\")\n337: \n338:     p_clean = sub.add_parser(\"cleanup\", help=\"Prune stale LFS objects and run git gc (dry-run by default)\")\n339:     p_clean.add_argument(\"--repo\", action=\"append\", default=[])\n340:     p_clean.add_argument(\"--workspace\", default=\"\")\n341:     p_clean.add_argument(\"--execute\", action=\"store_true\")\n342:     p_clean.add_argument(\"--prune-now\", action=\"store_true\")\n343:     p_clean.add_argument(\"--output\", default=\"\")\n344: \n345:     p_harden = sub.add_parser(\"harden-lfs\", help=\"Configure local Git LFS retention settings\")\n346:     p_harden.add_argument(\"--repo\", action=\"append\", default=[])\n347:     p_harden.add_argument(\"--workspace\", default=\"\")\n348:     p_harden.add_argument(\"--prune-offset-days\", type=int, default=1)\n349:     p_harden.add_argument(\"--dry-run\", action=\"store_true\")\n350:     p_harden.add_argument(\"--output\", default=\"\")\n351: \n352:     args = parser.parse_args(argv)\n353:     if args.cmd == \"scan\":\n354:         report = scan_repo(Path(args.repo), base=args.base, max_mb=args.max_mb)\n355:         payload = json.dumps(report, indent=2)\n356:         _write_output(payload, args.output)\n357:         print(payload)\n358:         return 1 if report[\"issues_found\"] > 0 else 0\n359: \n360:     targets = resolve_repos(args.repo, args.workspace or None)\n361:     if args.cmd == \"audit\":\n362:         results = [audit_repo(r) for r in targets]\n363:     elif args.cmd == \"cleanup\":\n364:         results = [cleanup_repo(r, execute=args.execute, prune_now=args.prune_now) for r in targets]\n365:     else:\n366:         results = [harden_lfs_repo(r, prune_offset_days=args.prune_offset_days, dry_run=args.dry_run) for r in targets]\n367: \n368:     payload = json.dumps({\"repos\": results}, indent=2)\n369:     _write_output(payload, args.output)\n370:     print(payload)\n371:     return 0"
+    },
+    {
+      "bucket": "missing_docstrings",
+      "severity": "Docs",
+      "module": ".opencode/skills/scientific-orbital-mechanics/scripts/orbit_client.py",
+      "line_range": "L61-L84",
+      "reason": "Missing tier-1/2 symbol docstring / why-comment (tier-3 exempt symbols excluded)",
+      "recommended_action": "Add tier-appropriate docstrings/why-comments per documentation-and-adrs \u00a7Docstring Tiers (or confirm deletion if unused/orphan)",
+      "excerpt": "61: def main(argv: Optional[List[str]] = None) -> int:\n62:     tokens = list(sys.argv[1:] if argv is None else argv)\n63:     if \"--help\" in tokens or \"-h\" in tokens:\n64:         print(\"Thin client for compiled Vidur engine: \" + SLUG)\n65:         print(\"Actions: \" + \", \".join(KNOWN_ACTIONS))\n66:         return 0\n67: \n68:     action, args, repo = _parse_kv_args(tokens)\n69:     res = run_via_vidur(SLUG, action, args=args, repo=repo)\n70:     report = res.get(\"result\", res)\n71:     out_text = json.dumps(report, indent=2)\n72: \n73:     out_path = args.get(\"output\") if False else None\n74:     if out_path:\n75:         p = Path(str(out_path))\n76:         p.parent.mkdir(parents=True, exist_ok=True)\n77:         payload = report.get(\"report\", report) if isinstance(report, dict) else report\n78:         p.write_text(json.dumps(payload, indent=2) + \"\\n\", encoding=\"utf-8\")\n79:     else:\n80:         print(out_text)\n81: \n82:     if isinstance(report, dict) and \"exit_code\" in report:\n83:         return int(report[\"exit_code\"])\n84:     return 0\n85: \n86: \n87: if __name__ == \"__main__\":\n88:     raise SystemExit(main())"
+    }
+  ]
+}

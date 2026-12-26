@@ -1,6 +1,6 @@
 {
   "repo": "C:\\Projects\\ai-middleware-workspace\\thin-skills-sample-app",
-  "generated_at": "2026-12-26T09:46:41+00:00",
+  "generated_at": "2026-12-26T10:16:45+00:00",
   "summary": {
     "modules": 8,
     "edges": 1,
@@ -659,9 +659,9 @@
       "has_main_guard": true,
       "has_route_decorator": false,
       "parse_error": null,
-      "mtime_ns": 1798278377641740000,
-      "size": 3018,
-      "sha256": "772b13f6df7fedbe0ed662eb4ec8a067607c547a436cb7195a25fa919e0f7f33",
+      "mtime_ns": 1798278418237138800,
+      "size": 3019,
+      "sha256": "a39261952ceb480a832bd714954f18db019d1b3220d126ea3cca6da3003a507b",
       "imports": [],
       "imported_by": [],
       "is_root": true

@@ -1,6 +1,6 @@
 # Architecture & Code Graph
 
-Generated: `2026-12-26T09:46:41+00:00` | Modules: **8** | Edges: **1** | Symbols: **30** | Missing Docs: **0** | Orphan Modules: **0**
+Generated: `2026-12-26T10:16:45+00:00` | Modules: **8** | Edges: **1** | Symbols: **30** | Missing Docs: **0** | Orphan Modules: **0**
 
 ## Dependency Graph
 
