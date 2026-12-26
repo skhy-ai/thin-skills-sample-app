@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "aimiddleware-vidur": {
+      "type": "local",
+      "command": [
+        "C:\\Users\\localasus2023\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "aimiddleware.cli",
+        "mcp",
+        "serve"
+      ],
+      "environment": {
+        "PYTHONPATH": "c:\\Projects\\ai-middleware-workspace\\ai-middleware-core;c:\\Projects\\ai-middleware-workspace\\ai-middleware-core\\packages\\vidur\\src"
+      },
+      "enabled": true
+    }
+  }
+}
