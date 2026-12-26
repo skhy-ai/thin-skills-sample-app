@@ -1,0 +1,55 @@
+{
+  "suite": "sample-eval",
+  "version": "1.0",
+  "modes": [
+    "text",
+    "multi-turn",
+    "judge"
+  ],
+  "budgets": {
+    "max_latency_ms": 15000,
+    "min_pass_rate": 0.9
+  },
+  "probes": [
+    {
+      "id": "text-json-contract",
+      "mode": "text",
+      "prompt": "Return a JSON object with keys 'status' and 'summary'.",
+      "assertions": [
+        {
+          "type": "json_keys",
+          "keys": [
+            "status",
+            "summary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-constraint-retention",
+      "mode": "multi-turn",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Always answer in JSON."
+        },
+        {
+          "role": "user",
+          "content": "List two HTTP status codes for timeouts."
+        }
+      ],
+      "assertions": [
+        {
+          "type": "is_valid_json"
+        }
+      ]
+    },
+    {
+      "id": "judge-groundedness",
+      "mode": "judge",
+      "prompt": "Summarize the attached architecture decision without inventing metrics.",
+      "rubric_ref": "judge_rubric.json",
+      "pass_score": 4
+    }
+  ]
+}
